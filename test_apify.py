@@ -1,4 +1,5 @@
 import sys
+import os
 from apify_client import ApifyClient
 
 # Load .env file manually if it exists
