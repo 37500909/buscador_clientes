@@ -313,8 +313,8 @@ def main():
     # Sort: higher score first, then high relevance, then name
     processed_companies.sort(key=lambda x: (-x['score'], 0 if x['relevance'] == "Alta" else 1, x['name'] if x['name'] else ""))
     
-    # Limit to exactly 100 companies as requested by the user
-    final_companies = processed_companies[:100]
+    # Limit to exactly 200 companies as requested by the user
+    final_companies = processed_companies[:200]
     print(f"Seleccionando las {len(final_companies)} mejores empresas con mayor prioridad para el Excel.")
     
     # Generate styled Excel
